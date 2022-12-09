@@ -98,3 +98,38 @@ https://awswithatiq.com/install-mysql-server-in-amazon-linux-2/
 ![image](https://user-images.githubusercontent.com/62860262/206269590-e071c4f4-36be-42f7-8472-ece7b4821cd4.png)
 
 
+Setting up monitoring:
+
+![image](https://user-images.githubusercontent.com/62860262/206768504-23c30032-96ca-4100-83aa-2653e73d3b2e.png)
+
+
+Here the CPU utilization comes up:
+
+![image](https://user-images.githubusercontent.com/62860262/206768528-d8a32bb1-8a85-436f-877c-e7bb0fa0fcd9.png)
+
+
+Create a CloudWatch alarm:
+
+![image](https://user-images.githubusercontent.com/62860262/206768557-d18bc086-a807-4429-85d9-8bd674349705.png)
+
+Similar to below:
+
+![image](https://user-images.githubusercontent.com/62860262/206768609-a80a857f-7c9c-4918-8776-6e5647b5fff3.png)
+
+
+Here are the recent alarm dashboard:
+
+![image](https://user-images.githubusercontent.com/62860262/206768631-8cf417aa-dcb0-4954-a533-423dc7bf7e3c.png)
+
+
+Alarm Configurations:
+
+![image](https://user-images.githubusercontent.com/62860262/206768644-e690007c-d5a4-45e7-a69f-ec85f865fcf8.png)
+
+
+Cloudtrail S3 Bucket log:
+
+![image](https://user-images.githubusercontent.com/62860262/206768667-cb6c986b-e887-474f-9dc7-ffc3fa6c78c8.png)
+
+
+These logs show the account ID of the user and any account information associated with the user.
